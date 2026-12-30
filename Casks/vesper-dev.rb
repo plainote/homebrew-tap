@@ -1,7 +1,7 @@
 # Written by plainote/vesper's scripts/dev-release; each release replaces it.
 cask "vesper-dev" do
-  version "0.0.927"
-  sha256 "5a6b285355e1effe937c4b5ffbeb9cf15eafafa43afda84a564376cf4f549997"
+  version "0.0.933"
+  sha256 "6b195161d99be75d005f2059744ba6fea73879ac7095f00ee61ca078ba069b6a"
 
   url "https://github.com/plainote/vesper-releases/releases/download/v#{version}/Vesper-Dev-#{version}.zip"
   name "Vesper Dev"
